@@ -1,0 +1,7 @@
+consistent_mesh: false
+latent_dim: 64
+hidden_layer: 2
+unet_depth: 5
+out_dim: 2
+pos_dim: 2
+accumulation_steps: 300

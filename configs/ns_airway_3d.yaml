@@ -1,0 +1,32 @@
+defaults:
+  - datasets: ns_airway_3d
+  - model: ns_airway_3d
+  - opt: ns_airway
+  - _self_
+  - override hydra/hydra_logging: none
+  - override hydra/job_logging: none
+
+# Static flags
+use_model: 'ns_pegnet'
+board: False
+plot: True
+dump_dir: "/sda1/yanghuoshan/projects/output/bsms-res/airway_ns"
+project: "train"
+base_seed: 42
+dataset_workers: 4
+batch: 4
+restore_dir: "/sda1/yanghuoshan/projects/output/bsms-res/airway_ns/ckpts/train/airway/20250428-101802"
+restore_step: 200000
+epochs: 20
+steps_per_epoch: 10000
+loss_freq: 1000
+save_freq: 10000
+plot_freq: 10000
+time_freq: 1000
+time_warm: 100
+
+# only to disable hydra's logging, ignore below
+hydra:  
+  output_subdir: null
+  run:  
+    dir: .

@@ -1,0 +1,31 @@
+defaults:
+  - datasets: concentration_PEMS
+  - model: concentration_PEMS
+  - opt: concentration_PEMS
+  - _self_
+  - override hydra/hydra_logging: none
+  - override hydra/job_logging: none
+
+# Static flags
+use_model: 'adns_pegnet'
+board: False
+plot: True
+dump_dir: "/sda1/yanghuoshan/projects/output/PEMS/"
+project: "train"
+dataset_workers: 4
+batch: 4
+restore_dir: "/sda1/yanghuoshan/projects/output/PEMS/ckpts/train/concentration/20250430-222612"
+restore_step: 200000
+epochs: 20
+steps_per_epoch: 10000
+loss_freq: 1000
+save_freq: 10000
+plot_freq: 10000
+time_freq: 1000
+time_warm: 100
+
+# only to disable hydra's logging, ignore below
+hydra:  
+  output_subdir: null
+  run:  
+    dir: .

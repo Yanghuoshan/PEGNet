@@ -1,0 +1,12 @@
+tf_dataset_name: "GS"
+tf_dataset_dir: /media/nfs0/yanghuoshan/dataset/
+root: '/sda2/yanghuoshan/dataset_hdf5/'
+field_names: ["node_type", "cells", "mesh_pos", "cu", "cv"]
+input_field_names: ["cu", "cv"]
+output_field_names: ["cu", "cv"]
+mesh_type: "quad"
+unet_depth: 5
+consist_mesh: false
+space_dim: 2
+noise_level: [0.02, 0.02]
+noise_gamma: 1.0

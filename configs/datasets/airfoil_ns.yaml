@@ -1,0 +1,12 @@
+tf_dataset_name: "airfoil"
+tf_dataset_dir: /media/nfs0/yanghuoshan/dataset/
+root: '/media/nfs0/yanghuoshan/dataset_hdf5/'
+field_names: ["node_type", "cells", "mesh_pos", "density", "velocity", "pressure"]
+input_field_names: ["velocity", "density"]
+output_field_names: ["velocity", "density"]
+mesh_type: "tri"
+unet_depth: 7
+consist_mesh: false
+space_dim: 2
+noise_level: [0.02, 0.02, 0.01]
+noise_gamma: 1.0

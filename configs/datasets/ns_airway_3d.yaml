@@ -1,0 +1,12 @@
+tf_dataset_name: "airway"
+tf_dataset_dir: ""
+root: '/sda1/yanghuoshan/tmp/datasets_hdf5/'
+field_names: ["node_type", "cells", "mesh_pos", "velocity", "pressure"]
+input_field_names: ["velocity", "pressure"]
+output_field_names: ["velocity", "pressure"]
+mesh_type: "tetra"
+unet_depth: 5
+consist_mesh: false
+space_dim: 3
+noise_level: [0.02, 0.02, 0.02, 0.01]
+noise_gamma: 1.0
